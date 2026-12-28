@@ -103,9 +103,10 @@ printf '\n## [%s] %s | %s\n' "$TODAY" "$OP" "$MSG" >> "$VAULT/wiki/log.md"
    for f in index log overview; do
        cp "$SKILL_DIR/assets/$f.md.template" "$TARGET/wiki/$f.md"
    done
-   # placeholder 치환 (BSD sed)
-   sed -i '' "s/{{DATE}}/$TODAY/g" "$TARGET/CLAUDE.md" "$TARGET/wiki/"{index,log,overview}.md
-   sed -i '' "s|{{TARGET}}|$TARGET|g" "$TARGET/CLAUDE.md" "$TARGET/wiki/log.md"
+   # placeholder 치환 (-i.bak 은 macOS와 Linux의 sed에서 모두 동작한다)
+   sed -i.bak "s/{{DATE}}/$TODAY/g" "$TARGET/CLAUDE.md" "$TARGET/wiki/"{index,log,overview}.md
+   sed -i.bak "s|{{TARGET}}|$TARGET|g" "$TARGET/CLAUDE.md" "$TARGET/wiki/log.md"
+   rm -f "$TARGET/CLAUDE.md.bak" "$TARGET/wiki/"{index,log,overview}.md.bak
    ```
 
 4. **선택: 버전관리.** vault를 git으로 추적하면 변경 이력이 남는다. 사용자에게 물어보고 원하면:
