@@ -108,11 +108,11 @@ printf '\n## [%s] %s | %s\n' "$TODAY" "$OP" "$MSG" >> "$VAULT/wiki/log.md"
    sed -i '' "s|{{TARGET}}|$TARGET|g" "$TARGET/CLAUDE.md" "$TARGET/wiki/log.md"
    ```
 
-4. **선택: 버전관리.** vault를 git/jj로 추적하면 변경 이력이 남는다. 사용자에게 물어보고 원하면:
+4. **선택: 버전관리.** vault를 git으로 추적하면 변경 이력이 남는다. 사용자에게 물어보고 원하면:
    ```bash
    (cd "$TARGET" && git init -q && git add -A && git commit -qm "chore: LLM wiki vault 초기화")
    ```
-   (jj 사용자라면 `jj git init --colocate` 후 describe.) 강요하지 않는다.
+   강요하지 않는다.
 
 5. **Obsidian 힌트** (작성하지 말고 안내만): `Obsidian을 쓴다면 .obsidian/app.json 의 attachmentFolderPath 를 "raw/assets" 로.`
 
