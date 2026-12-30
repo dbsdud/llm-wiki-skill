@@ -1,7 +1,7 @@
 name: release-please
 
 # 각 프로젝트의 호출용 워크플로.
-# 실제 로직은 중앙 repo(dbsdud/.github)의 재사용 워크플로에 있다.
+# 실제 로직은 중앙 repo(hwang-uno/.github)의 재사용 워크플로에 있다.
 # .github/workflows/release.yml 위치에 둔다.
 
 on:
@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   release:
-    uses: dbsdud/.github/.github/workflows/release-please.yml@main
+    uses: hwang-uno/.github/.github/workflows/release-please.yml@main
     secrets: inherit
     # 필요 시 입력 재정의 가능(보통 불필요):
     # with:

@@ -14,7 +14,7 @@ Unlike [graphify](https://github.com/safishamsi/graphify) (a one-shot per-projec
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/dbsdud/llm-wiki-skill.git ~/.claude/skills/wiki
+git clone https://github.com/hwang-uno/llm-wiki-skill.git ~/.claude/skills/wiki
 ```
 
 Add a pointer in your global `~/.claude/CLAUDE.md`:
@@ -118,4 +118,4 @@ MIT — see [LICENSE](LICENSE).
 ## Credits
 
 - Pattern: [Andrej Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
-- Skill author: [@dbsdud](https://github.com/dbsdud)
+- Skill author: [@hwang-uno](https://github.com/hwang-uno)
