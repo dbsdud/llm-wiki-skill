@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/hwang-uno/llm-wiki-skill/compare/v1.0.0...v1.0.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* Linux와 WSL에서도 새 vault 생성 지원 ([0047c9a](https://github.com/hwang-uno/llm-wiki-skill/commit/0047c9a31b40f0a106f86ff346cc8c13f3b89aa1))
+
 ## 1.0.0 (2026-06-30)
 
 
